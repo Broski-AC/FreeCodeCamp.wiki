@@ -3,14 +3,23 @@
 All failed attempts to show progress!
 
 `for x in range(1, (maxvalue+1)):`
+
     `total = 0`
+
     `for k, v in fizzBuzz_dict.items():`
+
         `v = int(v)`
+
         `total = sum(1 for y in fizzBuzz_dict.values() if (v%x != 0))`
+
         `a = [k for k in fizzBuzz_dict.keys() if (v%x == 0)]`
+
         `if total > 0:`
+
             `print(x)`
+
         `else:`
+
             `print(a)`
 
 `x = 1`
