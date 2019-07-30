@@ -1,8 +1,8 @@
 <h1>Old code and samples to work through 100 doors</h1>
 <h2>Sample Code</h2>
-`doors = ['open', 'Closed', 'Open', 'Closed']
-i = 0
-x = 1
+`doors = ['open', 'Closed', 'Open', 'Closed']`
+`i = 0`
+`x = 1
 doors = ['Open' if doors[book] == 'Closed' else doors[book] for book in range(i, len(doors), x)]
 print(doors)`
 
